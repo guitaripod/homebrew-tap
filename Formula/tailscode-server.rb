@@ -1,8 +1,8 @@
 class TailscodeServer < Formula
   desc "Server that runs coding agents on this Mac for Tailscode, over Tailscale"
   homepage "https://github.com/guitaripod/tailscode-server"
-  url "https://github.com/guitaripod/tailscode-server/releases/download/1.52.0/tailscode-server-1.52.0-darwin-arm64.tar.gz"
-  sha256 "3d1a0a86939d2438ac4ea00282a14c22091a5614f832a35e8f1b8b78f1a2689e"
+  url "https://github.com/guitaripod/tailscode-server/releases/download/1.52.1/tailscode-server-1.52.1-darwin-arm64.tar.gz"
+  sha256 "d5d67eb913519fe6de1eadea1c0b98042de3bc058e87d86668d44450b55f05c6"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
