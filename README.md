@@ -21,10 +21,10 @@ brew install starcraft-cli
 
 ## Services
 
-`claude-bridge` (prebuilt, Apple silicon) and `delegate` are signed under a fixed identity, so macOS keeps a firewall or privacy permission across `brew upgrade`.
+`tailscode-server` (prebuilt, Apple silicon; called `claude-bridge` before 1.52.0) and `delegate` are signed under a fixed identity, so macOS keeps a firewall or privacy permission across `brew upgrade`.
 
 ```bash
-brew install claude-bridge delegate
-brew services start claude-bridge
-claude-bridge pair
+brew install tailscode-server delegate
+brew services start tailscode-server
+tailscode-server pair
 ```
