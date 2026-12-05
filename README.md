@@ -6,6 +6,7 @@ This is a Homebrew tap for installing tools created by @guitaripod.
 
 ```bash
 brew tap guitaripod/tap
+brew trust guitaripod/tap   # Homebrew 7 and later ask for this once
 brew install speedrun-cli
 # or
 brew install pomme
