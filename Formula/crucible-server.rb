@@ -2,7 +2,7 @@ class CrucibleServer < Formula
   desc "Companion to Plex for Crucible: skips, Previously On and answers from a model you choose"
   homepage "https://github.com/guitaripod/Crucible/tree/master/server"
   license "GPL-3.0-only"
-  version "0.8.0"
+  version "0.12.0"
 
   livecheck do
     url :stable
@@ -15,12 +15,12 @@ class CrucibleServer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guitaripod/Crucible/releases/download/server-v0.8.0/crucible-server-0.8.0-macos-arm64.tar.gz"
-      sha256 "d3d76dc2659077f003e76d60602bc2f25281e6beb63a54011b43b398ed4d9272"
+      url "https://github.com/guitaripod/Crucible/releases/download/server-v0.12.0/crucible-server-0.12.0-macos-arm64.tar.gz"
+      sha256 "2351688f32d000d90108a3cfa9847100a73f06123a56610ca1c9030f391fc80d"
     end
     on_intel do
-      url "https://github.com/guitaripod/Crucible/releases/download/server-v0.8.0/crucible-server-0.8.0-macos-x86_64.tar.gz"
-      sha256 "73936e9a37e70fcbc262d7a512e90463c233c2801c24c93892794873989524d7"
+      url "https://github.com/guitaripod/Crucible/releases/download/server-v0.12.0/crucible-server-0.12.0-macos-x86_64.tar.gz"
+      sha256 "128bd36fb72b43c24101a43e0f8a6b8595f3a61f6314183192e3f58c36ce2dfe"
     end
   end
 
