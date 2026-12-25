@@ -14,12 +14,12 @@ class FlaccyServer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guitaripod/flaccy/releases/download/server-v1.8.0/flaccy-server-1.8.0-macos-arm64.tar.gz"
-      sha256 "e480b96905945af6d0eb909daf291b7fded0ed99bcdf7a35bf321b0277d7de19"
+      url "https://github.com/guitaripod/flaccy/releases/download/server-v1.9.0/flaccy-server-1.9.0-macos-arm64.tar.gz"
+      sha256 "b064fe9d53436377d7156b1e406a9ecab7180faf77a07528255943bebf2daf9a"
     end
     on_intel do
-      url "https://github.com/guitaripod/flaccy/releases/download/server-v1.8.0/flaccy-server-1.8.0-macos-x86_64.tar.gz"
-      sha256 "7a8e314b394234a6904bd080c93c16b888b9c2fc42d32005552d0a804d37b2a0"
+      url "https://github.com/guitaripod/flaccy/releases/download/server-v1.9.0/flaccy-server-1.9.0-macos-x86_64.tar.gz"
+      sha256 "a516891e93d4019e70c7b863e846a994d9d1fcfb9ebddb6829541653befcfbd5"
     end
   end
 
